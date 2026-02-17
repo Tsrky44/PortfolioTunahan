@@ -1,0 +1,1 @@
+bu dosyada front-end geliştirici arkadaşlar için ufak bir çalşma hazırladım

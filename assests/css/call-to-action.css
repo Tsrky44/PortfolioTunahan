@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1110px;
+    height: 349px;
+    background-color: black;
+}
+.container{
+    position: absolute;
+    justify-content: space-between;
+    margin-left: 96px;
+    margin-top: 83px;
+    margin-bottom: 82px;
+}
+.container h1 {
+    color: white;
+    margin-bottom: 24px;
+    
+}
+.container button{
+    background-color: #DC3545;
+    width: 208px;
+    height: 64px;
+    border-radius: 3px;
+}
+.container button a {
+    padding: 16px 72p 16px 72px;
+    color: white;
+    text-decoration: none;
+    font-family: serif;
+    
+}
+.image {
+    float: right;
+    margin-right: 61.5px;
+    margin-top: 36px;
+
+}
+

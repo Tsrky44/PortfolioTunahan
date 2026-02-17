@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+  
+}
+
+body {
+  font-family: system-ui;
+}
+
+.container {
+  width: 1440px;
+  height: 1024px;
+  margin-inline: auto;
+
+  background-image: url('/assests/img/fda68940fef2bf27371c5c4f4af408038bdb5b62.png');
+
+  text-align: center;
+}
+
+.container h1 {
+  
+  font-size: 80px;
+  color: white;
+
+  
+  padding-top: 313px;
+
+
+  margin-bottom: 24px;
+}
+
+.container p {
+  font-size: 30px;
+  color: white;
+
+  margin-bottom: 40px;
+}
+
+
+
+.button {
+    background-color: #084CAC;
+    padding: 16px 40px;
+    border-radius: 32px;
+    
+    
+  
+}
+.container a {
+    text-decoration: none;
+    color: white;
+}
